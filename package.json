@@ -1,0 +1,12 @@
+{
+  "name": "phantom-presence-server",
+  "version": "1.0.0",
+  "description": "Presence + heartbeat relay for the Phantom Stand script. Tracks every active host/stand instance so the Owner tab in the GUI can list them and let the host teleport (Join) to any of them.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
